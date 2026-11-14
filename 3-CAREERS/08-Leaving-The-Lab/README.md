@@ -522,6 +522,22 @@ I understand that people decide to leave the lab for different reasons, and may 
 >- Clean out your desk so that a future student can use it. Let Katherine know about any files you’re leaving behind (e.g. graded labs, well organized and labeled paper copies of surveys).
 >- Return your keys to the main SEOE office (or Katherine).
 
+>_[SilbigerLab_2026](https://github.com/SilbigerLab/.github/blob/main/README.md)_:
+>
+>When you leave the Silbiger Lab, please work through the following before your last day to ensure a smooth transition for you and for the lab.
+>
+>- [ ] If you have a space in the lab(s) that only you occupy, clear it out. Any shared equipment and supplies must be returned to their designated spot and its location updated on the UH Inventory spreadsheet.
+>- [ ] Add any equipment that you are leaving behind to the UH Inventory spreadsheet.
+>- [ ] If you are leaving any samples behind, make sure they are properly stored and labeled (what they are, your name, dates, and why they are important to keep). If chemicals are involved, follow proper labeling guidelines from the UH Environmental Health and Safety Office.
+>- [ ] Make sure all chemicals you have used are properly labeled and in the UH Chemical Inventory spreadsheet.
+>- [ ] Properly tag and dispose of chemical waste and unnecessary samples.
+>- [ ] Share backups of all data, lab notebooks, and manuscript drafts with Dr. Silbiger.
+>- [ ] Decide on a timeline to publish remaining work, and plans for the lab to take over publishing if deadlines are not met and communication is not maintained.
+>- [ ] Add example documents (fieldwork planning spreadsheets, funded grants/fellowships, thesis proposal, thesis) to the Lab Drive.
+>- [ ] Back up important files from your UH email and Google Drive.
+>- [ ] Back up important files from the lab computers, if applicable.
+>- [ ] Provide Dr. Silbiger with permanent contact information.
+
 >_[VuraWeisLab_2026](https://xuv.scs.illinois.edu/Vura-Weis%20Group%20Policy_v7.pdf)_:
 >
 >When a group member graduates, as a PhD or as a Master, the group member’s contributions should be celebrated in a group event. The group social chair should take the initiative in organizing this event. The group event may be a shared meal, a potluck, a board games party or any other appropriate activity. Regardless of how a group member exits the group, steps should be taken with cooperation from the departing group member to ensure that any useful skills or knowledge developed by said group member will remain available to the group.

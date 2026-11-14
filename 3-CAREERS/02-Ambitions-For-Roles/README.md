@@ -560,6 +560,15 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >All lab members are expected to serve as the lead author for at least one conference paper per year. For conference abstracts, Aaron expects to have a draft at a minimum of 3 days prior to the deadline. For the full conference paper, he expects to have a complete draft at a minimum of 2 weeks prior to the deadline. For journal articles with deadlines (this case is pretty rare), he expects to have a complete draft at a minimum of 6 weeks prior to the deadline. This allows Aaron the time to give you written constructive feedback while also leaving you with enough time to incorporate my feedback in time.
 
+>_[SilbigerLab_2026](https://github.com/SilbigerLab/.github/blob/main/README.md)_:
+>
+>Graduate students are expected to structure their dissertations around publishable manuscripts:
+>
+>- The majority of dissertation chapters should be submitted to peer-reviewed journals before the dissertation defense.
+>- All remaining dissertation/thesis chapters should be submitted for publication within one year of graduation.
+>
+>Acceptance depends on the peer-review process and is outside a student's control but timely submission is an expected component of graduate training.
+
 >_[Thrash_2026](https://thethrashlab.com/wp-content/uploads/2025/09/Thrash-Lab-personnel-expectations_7.pdf)_:
 >
 >Produce at least 3 first-author publications during your Ph.D. (excluding Genome Announcements).

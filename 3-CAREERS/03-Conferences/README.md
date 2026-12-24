@@ -120,7 +120,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >Meeting & Conference Participation: Each lab member should participate to a symposium or conference once a year or two years (national or international), providing there is sufficient funds available. While a poster presentation is not expected the first year, submission of an abstract for poster and/or oral presentation is required afterwards. Traveling and meeting registration is supported by the lab budget and external funds. Trainees should indicate which meeting(s) they would like to participate during their yearly IDP meetings.
 
->_[MindaLab_2026](https://osf.io/download/arywg/)_:
+>_[MindaLab_2026](https://mindalab.com/wp-content/uploads/2026/10/categorization_lab_manual.pdf)_:
 >
 >7.1 Conference Funding A local conference might cost several hundred dollars to attend and a national or international conference might cost over one thousand dollars. I can subsidize at least one conference per year, and the Psychology Department also oﬀers $250 per presenting student, per year. There are also travel scholarships available for many of the conferences. Information about these scholarships is usually available from conference websites.
 >

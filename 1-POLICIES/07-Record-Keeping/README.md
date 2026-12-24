@@ -121,7 +121,7 @@ Shared resources (presentations, protocols, plasmid DB, reagents, freezers/LN2, 
 >
 >Within this folder are subfolders for each aspect of the study from ethics to recruitment. If there are multiple studies attached to one ethics, there will be subfolders within the project folder indicating the project's title and the researchers name.If changes have been made to the study, these folders will need to be updated so that we have the most up-to-date information on how the study was conducted. This is to ensure that our studies are reproducible to the maximum extent we can manage.
 
->_[MindaLab_2026](https://osf.io/download/arywg/)_:
+>_[MindaLab_2026](https://mindalab.com/wp-content/uploads/2026/10/categorization_lab_manual.pdf)_:
 >
 >Every ongoing research product should have an associated MS Word or Google Doc that is shared with lab members who are involved in that project. At the top of the document, is the internal title for the project, the names of the associated lab members, and links to important documents/folders (Manuscript drafts, data ﬁles, R-code). If you make a change in some code, collect data, edit a document, or do anything else related to a project, please record that information in the Google doc with the date and your initials.
 >

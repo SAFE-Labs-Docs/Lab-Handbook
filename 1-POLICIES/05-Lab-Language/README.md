@@ -67,7 +67,7 @@ The institutional language at the Italian Institute of Technology is English; no
 
 >_[CNIDevoLab_2025](https://cnidevolab.com/)_:
 >
->The common lab language is English, and as such we encourage everyone to communicate orally and in written form - while in shared settings – in that language. The lab belongs to a French institution, therefore administrative exchanges, general communication and bureaucracy will be most likely in French; we take care of providing translations when necessary. Proficiency in French remains useful within the institute, as well as when traveling throughout the country. Learning opportunities are available with CNRS or other resources such as [France Université Numérique](https://www.fun-mooc.fr).
+>The common lab language is English, and as such we encourage everyone to communicate orally and written - while in shared settings – in that language. The lab belongs to a French institution, therefore administrative exchanges, general communication and bureaucracy will be most likely in French; we take care of providing translations when necessary. Proficiency in French remains useful within the institute, as well as when traveling throughout the country. Learning opportunities are available with CNRS or other resources such as [France Université Numérique](https://www.fun-mooc.fr).
 
 >_[GalupaLab_2025](https://www.galupalab.org/)_:
 >
@@ -106,11 +106,11 @@ The institutional language at the Italian Institute of Technology is English; no
 
 >_[RossiLab_2025](https://rossilab.iit.it)_:
 >
->The lab language is English. Any professional conversation, oral and written, during work activities must be in English: these include presentations and discussion at lab meetings, scientific output, and email exchanges.  Outside of professional meetings, the lab strives for inclusive communication: verbal exchanges should adopt the common language that allows everyone to participate.
+>The lab language is English. Any professional conversation, oral and written, during work activities must be in English: these include presentations and discussion at lab meetings, scientific output, and email exchanges.  Outside of professional meetings, the lab strives for inclusive communication: verbal exchanges should adopt the common language that allow everyone to participate.
 > 
-> The institutional language at the Italian Institute of Technology is English; nonetheless, many administrative exchanges and, alas, some forms, of Italian bureaucracy are still in Italian. Proficiency in Italian is therefore useful within the institute, as well as when traveling throughout the country.
+> The institutional language at the Italian Institute of Technology is English; nonetheless, some administrative exchanges and, alas, some forms, of Italian bureaucracy are still in Italian. Proficiency in Italian may therefore turn useful within the institute, as well as when traveling throughout the country.
 > 
-> For our scientific production, I encourage the use of LLMs to proofread and refine original written material; however, I won't accept fully AI generated material. Instead, I incentivise the use of LLMs and other AI tools to streamline and automate bureaucracy, coding and other procedures by providing paid access to the most modern tools (e.g. currently, chatGPT).
+> For our scientific production, I encourage the use LLMs to proofread and refine original written material; however, I won't accept fully AI generated material. Instead, I incentivise the use of LLMs and other AI tools to streamline and automate bureaucracy, coding and other procedures by providing paid access to the most modern tools (e.g. currently, chatGPT).
 
 
 >_[MariottiLab_2025](http://www.in.cnr.it/index.php/it/people-it/833-letizia-mariotti)_:

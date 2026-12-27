@@ -557,7 +557,7 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
->New members should review the Handbook and communicate any questions, concerns, or suggestions to Pablo. Additionally, part of the onboarding process will include completing worksheets on Mentoring Expectation Scales, Mentee Needs and Wants, and the Mentorship Agreement included in the Cornell [FAIM Practical Toolkit for Mentoring](https://faculty-inclusive-mentoring.cornell.edu/practical-toolkit-for-mentoring/) within the Effective Mentorship Plan folder.
+>New members should review the Handbook and communicate any questions, concerns, or suggestions to Pablo. Additionally, part of the onboarding process will include completing worksheets on Mentoring Expectation Scales, Mentee Needs and Wants, and the Mentorship Agreement included in the Cornell [Practical Toolkit for Mentoring](https://faculty-inclusive-mentoring.cornell.edu/practical-toolkit-for-mentoring/) within the Effective Mentorship Plan folder.
 
 >_[NicholGroup_2026](https://sites.rochester.edu/nichol/wp-content/uploads/2024/05/lab_manual.pdf)_:
 >
@@ -581,7 +581,7 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 
 >_[RIPLRT_2026](https://doi.org/10.5281/zenodo.23146333)_:
 >
->RIPLRT members are expected to read this manual and sign a form within your first 7 days in the RIPLRT indicates that the RIPLRt member have done so.
+>**Read this manual** and sign the acknowledgment form within your first 7 days.
 
 >_[SnyderGroup_2026](https://drive.google.com/file/d/1BchgsHCwpaEqxYKdwQkdqXjgIRpKtM6c/view)_:
 >

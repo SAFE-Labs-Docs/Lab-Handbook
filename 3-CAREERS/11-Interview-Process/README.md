@@ -236,7 +236,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 
 >_[MitsumeLab_2026](https://www.kz.tsukuba.ac.jp/~mitsume/info/for-students)_:
 >
->本研究室では非常に多岐にわたる研究テーマを展開しているので、研究室配属の際には例年、合同の説明会は行わず、研究室の全体的な内容は全て動画の形式 (本ページの下部に動画リンクがあります) で公開します。この、研究室のコンセプト・運営方針を伝える「動画コンテンツ」に加えて、各学生さんたちが興味のある研究内容を説明するために個別面談 (30分くらい。友人含め2〜4人程度であれば同時参加可。対面・オンラインの双方対応可) を行います。この個別面談は配属に必須となるので、できる限りフェーズ1開始前までに 3 の個別面談を済ませるようにしていただければと思います。ただし、個別面談は配属の優先度には関係しない (GPA のみで判断) ので、研究内容に興味があれば、気軽にご参加ください。また、個別面談では博士課程への進学とそれに際する給与待遇等を含む、大学院進学や将来のキャリアプランに関しても質問してもらって OK です。
+>本研究室では非常に多岐にわたる研究テーマを展開しているので、研究室配属の際には例年、合同の説明会は行わず、研究室の全体的な内容は全て動画の形式 (本ページの下部に動画リンクがあります) で公開します。この、研究室のコンセプト・運営方針を伝える「動画コンテンツ」に加えて、各学生さんたちが興味のある研究内容を説明するために個別面談 (30分くらい。友人含め2〜4人程度であれば同時参加可。対面・オンラインの双方対応可) を行います。この個別面談は配属に必須となるので、できる限りフェーズ1開始前までに個別面談を済ませるようにしていただければと思います。ただし、個別面談は配属の優先度には関係しない (GPA のみで判断) ので、研究内容に興味があれば、気軽にご参加ください。また、個別面談では博士課程への進学とそれに際する給与待遇等を含む、大学院進学や将来のキャリアプランに関しても質問してもらって OK です。
 >
 >希望者が枠数を超えた場合の配属基準
 >
@@ -244,7 +244,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 >
 >その他、研究室体験・相談のためのコンテンツ
 >
->slack 上の三目研所属学生による相談窓口: 三目研究室では slack というビジネス向けチャットツールを用いて、研究室所属メンバーとのコミュニケーションを行っています。この slack の中に、学生さん向け相談窓口のチャンネル ( #_lab_introduction ) を作成しました。このチャンネルは三目が見れない設定にしており、所属学生 (卒研生・大学院生) のみが参加していますので、学生さん視点からみた客観的な研究室の様子を知ることができると思います。気軽に質問してみてください。
+>オープンラボ: 研究室配属の時期に、所属学生の有志が学生居室で研究室を案内し、質問にもお答えします。事前予約は不要ですので、開催時間内に気軽にお越しください。学生さん視点からみた客観的な研究室の様子を知ることができると思います。日程と場所は、manaba の研究室配属の案内をご覧ください。なお、オープンラボに参加した場合も、配属を希望する方は、上記の個別面談が必要です。
 >
 >ご連絡いただく際に、これまでの研究のサマリーと、博士課程にて希望する研究の計画をプレゼン資料の形式で作成し、ご送付いただけると助かります。その上で、面談にてそれをご発表いただきつつ、その上で相談し、具体的な研究計画を作っていければと思います。
 >
@@ -269,7 +269,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 >
 >Other content for experiencing the lab and asking questions
 >
->Consultation channel on Slack run by Mitsume Lab students: the Mitsume Lab uses Slack, a business chat tool, to communicate with lab members. In this Slack we have created a consultation channel for prospective students (#_lab_introduction). The channel is set up so that Mitsume cannot see it, and only the lab's students (undergraduate thesis students and graduate students) are in it, so you can get an objective picture of the lab from a student's point of view. Feel free to ask questions.
+>Open lab: at lab allocation time, volunteers from among the lab's students show visitors around the lab from the student room and answer questions. No booking is needed, so feel free to drop in during the opening hours. You can get an objective picture of the lab from a student's point of view. For dates and location, see the lab allocation notice on manaba. If you want to be allocated to the lab, you still need the individual meeting described above, even if you have attended the open lab.
 >
 >When you contact us, it would be helpful if you could send us a summary of your current research and a presentation of the research plan you would like to pursue in the doctoral program. We would then like to have you present this information in an interview and discuss it with you to create a concrete research plan.
 >
@@ -385,9 +385,9 @@ The decision to recruit an applicant should depend on clear selection criteria t
 ### Netherlands
 >_[INSIGHTLab_2026](https://cjvanlissa.github.io/insight_lab/lab_manual.html)_:
 >
->The INSIGHT lab has conducted the first pilot of blind selection at Tilburg University. While this approach was positively reviewed, it places an undue burden on HR due to the lack of suitable automated systems. We will continue to push for more equitable recruitment at University strategy meetings. Meanwhile - we ask applicants to avoid mentioning information in their applications that could lead to biased evaluation, including demographic and cultural background, and photographs. Only mention information that is relevant to the job at hand.
+>The INSIGHT lab has conducted the first pilot of blind selection at Tilburg University. While this approach was positively reviewed, it places an undue burden on HR due to the lack of suitable automated systems. We will continue to push for more equitable recruitment at University strategy meetings. Meanwhile - we ask applicants to avoid mentioning information in their applications that could lead to biased evaluation, including demographic and cultural background, and photographs. Only mention information that is relevant to the job at hand (e.g., it's fine to mention that you studied at the University of Amsterdam, but don't mention that you are Dutch).
 >
->Selection panels typically consist of: The hiring PI/promotor; Other collaborators in the project/supervision team; One junior lab member. The members of interview panels are announced in the job vacancy.
+>Selection panels typically consist of: The hiring PI/promotor; Other collaborators in the project/supervision team; One junior lab member. The members of interview panels are anounced in the job vacancy.
 
 >_[MarsLab_2026](https://gitlab.tudelft.nl/mars-lab/Lab-Handbook/-/blob/main/MarsLabHandbook.md)_:
 >
@@ -425,9 +425,9 @@ The decision to recruit an applicant should depend on clear selection criteria t
 >
 >Admission to the lab will follow a two-stage process. After an initial review, applicants will be shortlisted and contacted to arrange online interviews. All final decisions will be made at the conclusion of these interviews. Please see the table below indicating the closing deadlines for applications, as well as the dates you can expect to hear back from us.
 >
->- Application closing date: 22 October 2026
->- Shortlist notification date: 29 October 2026
->- Final notification date: 5 November 2026
+>- Application closing date: 22 January 2026
+>- Shortlist notification date: 29 January 2026
+>- Final notification date: 5 February 2026
 
 ### South Korea
 
@@ -538,7 +538,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 >- Do other lab members approve of them joining the lab?
 >- Is there a lab member who would be a good fit as their paired mentor and is able to do so?
 >- Do I think they would mesh well with our lab’s culture and dynamics?
->- Have them demonstrated growth and resilience in their prior work, showing a potential for growth and future scientific excellence?
+>- Have they demonstrated growth and resilience in their prior work, showing a potential for growth and future scientific excellence?
 
 >_[CarolinaAffectiveScienceLab_2026](https://affectivesciencelab.com/join)_:
 >

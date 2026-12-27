@@ -647,7 +647,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
 >- **Project Ownership:** Every PhD student and postdoc has their own project. First projects for each trainee are initially proposed by me and then designed and implemented with my input. Postdocs may propose their own first project if they choose. Second projects are then proposed by the trainee. You are the driving force behind your project, taking ownership of it and all related elements. Plan ahead and be proactive.
->- **Project Assistance:** Technicians and undergraduate students will help with one or more ongoing projects in the lab. Technicians can expect to contribute as a co-author on at least one paper. Technicians are expected to help manage the lab as well. Undergraduate students will be considered for co-authorship if their contribution meets our guidelines discussed below.
+>- **Project Assistance:** Technicians and undergraduate students will help with one or more ongoing projects in the lab. Technicians can expect to contribute as a co-author on at least one paper. Technicians are expected to help manage the lab as well, as described here. Undergraduate students will be considered for co-authorship if their contribution meets our guidelines discussed below.
 
 >_[ARFC_2026](https://arfc.github.io/manual/expectations)_:
 >

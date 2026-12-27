@@ -42,7 +42,7 @@ Recording the key outcomes of each 1-on-1 meeting immediately after it takes pla
 
 >_[MayorLab_2026](https://mayor51.wixsite.com/mayorlab/lab-policy)_:
 >
->Monthly meetings:  Monthly small-group meetings serve a complementary purpose to weekly progress meetings: each trainee summarizes recent progress, sets goals for the coming month, and hears from peers about adjacent projects, fostering broader scientific awareness across the lab.
+>Monthly small-group meetings serve a complementary purpose to weekly progress meetings: each trainee summarizes recent progress, sets goals for the coming month, and hears from peers about adjacent projects, fostering broader scientific awareness across the lab.
 >
 >Before each meeting, every trainee should prepare a brief bullet-point summary of work completed since the last meeting and enter it into the shared SharePoint document. Trainees should also ensure that experiments are time-stamped in eLab and that the corresponding PDFs have been uploaded to the dedicated SharePoint folder. One new set of results or experiments can be presented in details but other new results should be presented during the bi-weekly progress meetings or during unscheduled check-ins (see below). After each meeting, Thibault will summarize the key priorities discussed.
 >

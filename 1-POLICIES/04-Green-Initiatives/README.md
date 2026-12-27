@@ -182,7 +182,7 @@ Economical use of equipment: when possible and not detrimental our instruments, 
 >
 >- **Transit**: I encourage you to take public transportation or share taxis between airports and conference venues whenever possible.
 >- **Electricity**: Turn off room lights when not in use and shut down computers between experiments.
->- **Composting**: Put coffee grounds, tea bags, and other compostable food scraps into the lab compost bin on the coffee cart.
+>- **Composting**: Put coffee grounds, tea bags, and other compostable food scraps into the lab compost bin in the snack cabinet.
 
 >_[GWLab_2026](https://github.com/GWLab-UML/Lab-manual/blob/main/CommunityGuidelines.md)_:
 >

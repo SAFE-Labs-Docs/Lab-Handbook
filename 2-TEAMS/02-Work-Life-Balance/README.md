@@ -527,9 +527,9 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >Leave requests must to be forwarded to your Line Manager/Supervisor for prior approval. Please consider work schedules and commitments when planning leave.
 
->_[MarshallLab_2026](https://www.dropbox.com/scl/fi/e8a2nu44kr8pfisf2v0eo/PhD_starter_guide_2025.docx?rlkey=sf763g9amofnh5s17f5xd63v4&st=n0ba66nu&dl=0)_:
+>_[MarshallLab_2026](https://www.dropbox.com/scl/fi/pmodvqpdkpv57p7ukilw9/PhD_starter_guide_2026.docx?rlkey=8ar6l11j7vhkbx19z4z5lep57&st=ptj2ltyw&dl=0)_:
 >
->Holidays: we all get the same amount of holiday, 27 days, plus university closure days. I don’t need advance notice of this, just make sure you fill in the holiday request form through myPGR. If you’re going on holiday, make sure you have arranged for someone to take care of any animal cultures you have running – this is your responsibility. I will try to give you advanced notice of my holidays, but I also sometimes just decide to take days off last minute, it’s fine for you to do this too.
+>Holidays: we all get the same amount of holiday, 27 days, plus university closure days. I don’t need advance notice of this; just make sure you fill in the holiday request form through myPGR. If you’re going on holiday, make sure you have arranged for someone to take care of any animal cultures you have running – this is your responsibility. I will try to give you advanced notice of my holidays, but I also sometimes just decide to take days off last minute, it’s fine for you to do this too.
 
 >_[MetaLab_2026](https://metacoglab.github.io/lab_wiki/mentoring)_:
 >

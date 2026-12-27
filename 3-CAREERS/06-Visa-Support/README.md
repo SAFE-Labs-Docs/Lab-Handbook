@@ -80,7 +80,7 @@ Visa costs when joining the lab from outside the UK vary by the applicant's citi
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->The visa process in the US is outrageously complicated, cumbersome, and expensive. Work with me and the UMB Office of International Services to ensure your visa paperwork and fees are submitted in a timely manner. Expect the process to take several months at least. Whenever possible, the lab funds all visa application fees. Note that most visas come with expiration dates and are tied to a specific employer. Work with me well in advance of the visa expiration or before moving on to your next job so we can work together to transition your visa.
+>The visa process in the US is outrageously complicated, cumbersome, and expensive. Work with me and the UMB Office of International Services to ensure your visa paperwork and fees are submitted in a timely manner. Expect the process to take several months at least. The lab funds all visa application fees. Note that most visas come with expiration dates and are tied to a specific employer. Work with me well in advance of the visa expiration or before moving on to your next job so we can work together to transition your visa.
 
 >_[ContextualDynamicsLab_2026](https://github.com/ContextLab/lab-manual/blob/master/lab_manual.pdf)_:
 >

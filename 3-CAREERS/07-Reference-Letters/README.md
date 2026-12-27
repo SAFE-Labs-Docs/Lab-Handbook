@@ -118,7 +118,7 @@ Reference letters will be provided to lab members at request, but these requests
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->Please inform me as far in advance as possible of deadlines for reference letters. I need two week’s notice if I’m writing a new or significantly revised reference letter or one week’s notice for a reference letter I’ve already drafted. Please send me your updated CV, any application materials you have drafted, and a list of any items you’d like to me highlight when requesting the letter.
+>Please inform me as far in advance as possible of deadlines for reference letters or writing feedback. I need two week’s notice if I’m writing a new or significantly revised reference letter or one week’s notice for a reference letter I’ve already drafted. Please send me your updated CV, any application materials you have drafted, and a list of any items you’d like to me highlight when requesting the letter.
 
 >_[AllisonAdolescentResearchLab_2026](https://www.med.unc.edu/pediatrics/adolresearch/wp-content/uploads/sites/1448/2025/10/Allison-Adolescent_Research_Lab_Manual.docx)_:
 >

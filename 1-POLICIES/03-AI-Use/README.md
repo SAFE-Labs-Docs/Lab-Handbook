@@ -196,8 +196,8 @@ AI language models may be used for grammar, spelling, and style checks; for writ
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->- AI tools may be used for some tasks in our lab with caution and all outputs must be verified.
->- **Code:** AI can be used to assist in writing code (e.g. Github Copilot) if the outputs are thoroughly tested, as you would for any manually generated code. AI cannot be used to write large amounts of code independently (”vibe coding”), as it will likely contain critical errors. All code must be well formatted and documented.
+>- AI tools may be used for some tasks in our lab with caution. All outputs must be verified. You are accountable for all the outputs that you use in your work.
+>- **Code:** AI can be used to assist in writing code (e.g. Github Copilot) if the outputs are thoroughly tested, as you would for any manually generated code. Manually confirm that each step does what you intended. AI cannot be used to write large amounts of code independently (”vibe coding”), as it will likely contain critical errors. Similarly, AI cannot be used to generate whole analysis (e.g. “compare these two groups”). All code must be well formatted and documented.
 >- **Transcription:** AI may be used for live transcription of meetings if necessary for accessibility and may be used to generate meeting summaries by tools that immediately delete recordings (e.g. Fireflies). Everyone in the meeting must consent first.
 >- **Literature Review:** AI can also be used to identify relevant papers for you to read. You must read these papers yourself rather than taking the tool’s summary as fact; these summaries usually have serious flaws in them.
 >- **Writing:** AI may be used to suggest minor edits, like reducing word counts or simplifying language. AI may never be used for original writing, including papers, presentations, applications, and reviews, as these should be in your own words.

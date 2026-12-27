@@ -143,7 +143,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 >_[MitsumeLab_2026](https://www.kz.tsukuba.ac.jp/~mitsume/info/for-students)_:
 >
->具体的には、三目研究室では「研究者としての良いキャリア形成の観点から、博士進学可能性のある学生のテーマは、論文化がある程度見えているテーマに設定する」ことを徹底しているというのが理由です。本音としては、研究者・科学者を目指す人にこそ、即座に結果が出るかが全く見えない極度にチャレンジングな研究をしてもらいたい、という想いがありますし、私自身もそういう研究者を目指していますが、学生さんの人生を預かる仕事でもあるので、現状はこのような方針で進めています。
+>具体的には、本研究室では「研究者としての良いキャリア形成の観点から、博士進学可能性のある学生のテーマは、論文化がある程度見えているテーマに設定する」ことを徹底しているというのが理由です。本音としては、研究者・科学者を目指す人にこそ、即座に結果が出るかが全く見えない極度にチャレンジングな研究をしてもらいたい、という想いがありますし、私自身もそういう研究者を目指していますが、学生さんの人生を預かる仕事でもあるので、現状はこのような方針で進めています。
 >
 >_English translation:_
 >
@@ -407,7 +407,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->I expect technicians to be our lab for 2 years, PhD students 4-5 years, and postdocs 4-6 years. Students and postdocs should at a minimum submit their first author paper and post it to bioRxiv before leaving the lab. If you can complete your publication in less than 4 years, you’re welcome to leave the lab then if you wish. All lab members will remain funded beyond these time ranges, provided they are still maintaining adequate progress. Establish your goals during the annual IDP meeting and keep track of your progress. I will provide feedback on your progress as needed. I expect you to keep on top of deadlines for your graduate program, conferences, fellowships, and trainings.
+>I expect technicians to be in our lab for 2 years, PhD students 4-5 years, and postdocs 4-6 years. Students and postdocs should at a minimum submit a first author original research paper and post it to bioRxiv before leaving the lab. If you can complete your publication in less than 4 years, you’re welcome to leave the lab then if you wish. All lab members will remain funded beyond these time ranges, provided they are still maintaining adequate progress. Establish your goals during the annual IDP meeting and keep track of your progress. I will provide feedback on your progress as needed. I expect you to keep on top of deadlines for your graduate program, conferences, fellowships, and trainings.
 
 >_[BerkeleyAgroecologyLab_2026](https://ourenvironment.berkeley.edu/people/timothy-bowles)_:
 >
@@ -478,8 +478,9 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >The most important goal of all lab members is to develop as scientists (except for the PI and any long-term research scientist, see below). The ways in which this scientific and career development happens differ by role:
 >
 >- *PhD students:* PhD students aim to gain enough expertise in a field to be able to teach themselves and others about new knowledge they contribute to it.
->- *Masters students:* Masters students aim to gain enough expertise in a field to use its tools and knowledge with mastery.
+>- *Master's students:* Master's students aim to gain enough expertise in a field to use its tools and knowledge with mastery.
 >- *Undergraduate students:* Undergraduate students aim to learn about a field enough to decide whether and how they'd like to pursue it.
+>- *Part-time affiliates:* Part-time affiliates (usually students outside the US) aim to participate in projects to acquire new skills or explore a field of research they wouldn't otherwise have access to.
 >- *Postdoctoral researchers:* Postdoctoral researchers aim to develop a body of work in the field to allow them to pursue their next career step, sometimes by learning new techniques or pivoting fields of research.
 >- *Research technicians:* Short-term technicians aim to learn about a field with the same goal as an undergraduate and perhaps begin developing work in the field to allow for a next career step.
 >- *Research scientists:* Long-term research scientists aim to carry out research projects and training of other lab members.

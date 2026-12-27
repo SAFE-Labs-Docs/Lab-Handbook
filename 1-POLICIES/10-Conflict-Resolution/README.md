@@ -63,7 +63,7 @@ One prominent reason that lab and interpersonal issues are not raised in a timel
 ### Netherlands
 >_[INSIGHTLab_2026](https://cjvanlissa.github.io/insight_lab/lab_manual.html)_:
 >
->Horizontal disagreements between lab members may be brought to the PI for mediation. If this does not lead to resolution, HR will be requested to mediate. In disagreements involving the PI, HR will be requested to mediate.
+>Horizontal disagreements between lab members may be brought to the PI for mediation. If this does not lead to resolution, HR will be requested to mediate. In disagreements involve the PI, HR will be requested to mediate.
 
 >_[MarsLab_2026](https://gitlab.tudelft.nl/mars-lab/Lab-Handbook/-/blob/main/MarsLabHandbook.md)_:
 >

@@ -243,7 +243,7 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 
 >_[INSIGHTLab_2026](https://cjvanlissa.github.io/insight_lab/lab_manual.html)_:
 >
->Be comprehensive and generous in crediting contributions. Nothing is lost by giving people fair credit. For published work, report each author's contribution according to the CRediT taxonomy. When planning the work, fill out a CRediT taxonomy to define intended roles at the start. If project roles and levels of contribution change, update the CRediT taxonomy accordingly. Before publishing a version of the manuscript, check that all authors recognize the CRediT taxonomy as accurate representation of the work done.
+>Be comprehensive and generous in crediting contributions. Nothing is lost by giving people fair credit. For published work, report each author's contribution according to the CRediT taxonomy: https://credit.niso.org/ When planning the work, fill out a CRediT taxonomy to define intended roles at the start. If project roles and levels of contribution change, update the CRediT taxonomy accordingly. Before publishing a version of the manuscript (e.g., as preprint or in a journal), check that all authors recognize the CRediT taxonomy as accurate representation of the work done.
 
 >_[MarsLab_2026](https://gitlab.tudelft.nl/mars-lab/Lab-Handbook/-/blob/main/MarsLabHandbook.md)_:
 >
@@ -271,9 +271,9 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 
 >_[UraiLab_2026](https://anne-urai.github.io/lab_wiki/)_:
 >
->Scientific autorship is a tricky business. I aim to discuss authorship early on, clarify expectations, and give regular updates when a project changes. If you are unsure about authorship, please let me know asap.
+>Scientific autorship is a tricky business (see here for discussion in my PhD lab). I aim to discuss authorship early on, clarify expectations, and give regular updates when a project changes. If you are unsure about authorship, please let me know asap.
 >
->I aim to have an honest authorship discussion at the moment a project looks like it might become a paper. Early on, we will try to settle on an initial authorship order that everybody is happy with, and clarify the expectations of everyone in the group. When the work changes, new people come on board or someone leaves, we should discuss again. Ideally, we discuss authorship expectations at every 6-month review meeting.
+>I aim to have an honest authorship discussion at the moment a project looks like it might become a paper (this is not necessarily always the case when we work together, for instance when you do a short student internship). Early on, we will try to settle on an initial authorship order that everybody is happy with, and clarify the expectations of everyone in the group. When the work changes, new people come on board or someone leaves, we should discuss again. Ideally, we discuss authorship expectations at every 6-month review meeting.
 >
 >Whatever authorship scheme we settle on, I encourage using the [Credit scheme](https://credit.niso.org/) with additional detail to keep track of everybody's contributions.
 
@@ -296,14 +296,14 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 ### Switzerland
 >_[AIDOSLab_2026](https://aidos.group/guide)_:
 >
->When submitting a paper to a machine learning venue, the order of authors should reflect their contribution and relevance for the project. Typically, this will mean that junior members, such as Ph.D. and graduate students, will be placed before more senior members. To assess whether a person is qualified to be an author on a manuscript, we will follow a set of rules. Anyone listed on a paper as an author has to satisfy all of the following criteria:
+>When submitting a paper to a machine learning venue, the order of authors should reflect their contribution and relevance for the project. Typically, this will mean that junior members, such as PhD and graduate students, will be placed before more senior members. To assess whether a person is qualified to be an author on a manuscript, we will follow a set of rules. Anyone listed on a paper as an author has to satisfy all of the following criteria:
 >
 >- 1. They have made substantial intellectual contributions to at least a subset of the work described in the manuscript.
 >- 2. They have participated in writing or revising the manuscript.
 >- 3. They are aware of the existence of the manuscript and of the intent to submit the manuscript to a certain venue.
 >- 4. They agree with the content of the manuscript and are willing to vouch for the correctness of the work.
 >
->In particular, there will not be any ‘courtesy authorships.’ Unless you raise this an issue with me, I will typically assume that there are no conflicts with these guidelines. Let me know well before the submission if this is not the case! Following these rules is a way for all of us to demonstrate scientific integrity. The main idea behind this rule is that everyone listed as an author should be comfortable with giving a talk on the work. If this is not the case, something is wrong.
+>In particular, there will not be any ‘courtesy authorships.’ Unless you raise this as an issue with me, I will typically assume that there are no conflicts with these guidelines. Let me know well before the submission if this is not the case! Following these rules is a way for all of us to demonstrate scientific integrity. The main idea behind this rule is that everyone listed as an author should be comfortable with giving a talk on the work. If this is not the case, something is wrong.
 
 >_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
@@ -344,7 +344,7 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 >
 >LightForm is collaborative research group, built on the idea that if we all help each other, we can all do better work, faster. As a consequence, many people will often contribute to our research outputs like data, software and publications. Therefore, it is important that authorship is considered carefully before publication, and that all contributions are appropriately acknowledged. At the very least, authorship should be discussed explicitly with all researchers involved, including PhD students, MSc and UG students, PDRAs, experimental officers and technicians. This does not mean that helping with research automatically implies authorship on a paper. In many cases a mention in the acknowledgements section will suffice. Nevertheless, authorship should be discussed before publication, so as to avoid any misunderstandings and to avoid missing out anyone's contribution. If agreement cannot be reached, arbitration should be sought via the project manager.
 
->_[MarshallLab_2026](https://www.dropbox.com/scl/fi/e8a2nu44kr8pfisf2v0eo/PhD_starter_guide_2025.docx?rlkey=sf763g9amofnh5s17f5xd63v4&st=n0ba66nu&dl=0)_:
+>_[MarshallLab_2026](https://www.dropbox.com/scl/fi/pmodvqpdkpv57p7ukilw9/PhD_starter_guide_2026.docx?rlkey=8ar6l11j7vhkbx19z4z5lep57&st=ptj2ltyw&dl=0)_:
 >
 >If someone has contributed something to a paper then they should be a named author, with their contribution clearly stated within the paper, following the CRediT guide: CRediT author statement | Elsevier. This includes undergraduate students and technicians. You should check with me about what a contribution looks like, before offering someone authorship. For example, someone feeding your animals whilst you’re on holiday isn’t a contribution, but someone carrying out an extra experiment for you would be. Finally, you should never submit a paper or pre-print without prior approval of all authors.
 

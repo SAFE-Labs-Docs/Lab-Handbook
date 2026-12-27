@@ -113,4 +113,4 @@ Lab members are often considering academia as a potential career. It informs tha
 
 >_[RIPLRT_2026](https://doi.org/10.5281/zenodo.23146333)_:
 >
->Each RIPLRT member is entitled to read any grant Dr. Rivera has submitted, whether it is ultimately funded or not: all grant documentations, similarly to everything else in RIPLRT, is available intra-lab within our Google Drive. Aside from being a good opportunity to learn how grants are written, this will also allow us to see his vision for the lab in the years ahead.
+>**Grants are open intra-group.** Members may read grant documents (funded or not) in the shared drive — both to learn how grants are written and to see the group's vision for the years ahead.

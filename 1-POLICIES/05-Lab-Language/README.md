@@ -98,7 +98,7 @@ The institutional language at the Italian Institute of Technology is English; no
 >* It is suggested to set the language of every software used to English (e.g., Office).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >The official language of the institute and the lab is English. Speaking a commonly used language is a sign of inclusivity but is also a crucial skill for science communication. By speaking Italian or other languages that are not English with other people present or entering the room, you are actively excluding your colleagues from the conversation. This is not acceptable at the workplace. For example, if you meet with someone in the cafeteria for a private conversation it’s ok to speak e.g. Italian. But if you go for lunch with other Italian lab members and speak Italian, then a non-Italian member joins the table, it is NOT ok to continue in Italian.
 >

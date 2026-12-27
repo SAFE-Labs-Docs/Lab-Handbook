@@ -56,7 +56,7 @@ One prominent reason that lab and interpersonal issues are not raised in a timel
 >If you feel something isn’t working (in the project, in how we work together, with a co-worker, in the lab) - my door is always open. I may not always be able to solve or change the issues you raise, but will do my best to try. And sometimes just discussing them is important.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >It is important to raise and solve inter-personal issues within the lab early. We all spend many hours of our days working together and a safe and open environment is crucial to being able to perform well and happily. If possible, issues should be raised to the PI during 1o1 meetings or during a separately scheduled meeting. The PI will advise on possible solutions and actions, invite the other parties to voice their point of view, and organize group discussions if adequate. If you don’t feel comfortable raising the issue with the PI, contact the [ombuds person](https://www.sissa.it/ombudspersons) or raise the issue with HR. 
 
@@ -224,8 +224,9 @@ One prominent reason that lab and interpersonal issues are not raised in a timel
 >
 >1. If comfortable doing so, request a meeting to raise the issue with Pablo.  
 >2. If not, please raise the issue anonymously by using [this evergreen, anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSflkX5cKRVLFCwp-WOSz3_yMqT0Z_fRCOcu6nXuHTujtnWzYg/viewform?usp=dialog).  
->3. If external involvement would be beneficial, consider consulting with external mentors. If you are a graduate student, options include discussion with members of your Thesis Committee or the Director of Graduate Studies for your Field. Regardless of whether or not you are a student, other options include contacting leadership within the School of Chemical and Biomolecular Engineering or other units at Cornell, if relevant. If not, contact our dedicated external advisor.  
->4. If none of the above steps are appropriate, other external resources include the list of confidential resources at Cornell or raising the issue with resources for workplace misconduct. Both are outlined below.
+>3. If external involvement would be beneficial, consider consulting with external mentors. If you are a graduate student, options include discussion with members of your Thesis Committee or the Director of Graduate Studies for your Field. Regardless of whether or not you are a student, other options include contacting leadership within the School of Chemical and Biomolecular Engineering or other units at Cornell, if relevant.  
+>4. If you prefer to consult with peers rather than professors, consider reaching out to the Cornell Empathy, Assistance & Referral Service (EARS), representatives of your Graduate Student Association (such as CheGSA for Chemical Engineering Students), or the Cornell Graduate Student Union.  
+>5. If none of the above steps are appropriate, other external resources include the list of confidential resources at Cornell or raising the issue with resources for workplace misconduct. Both are outlined below.
 
 >_[PinskyLab_2026](https://github.com/pinskylab/how_we_work/blob/master/working_agreement.qmd)_:
 >

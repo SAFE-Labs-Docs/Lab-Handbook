@@ -26,7 +26,7 @@ Implementing guidelines for giving and receiving feedback is good practice to en
 >We conduct annual lab-wide feedback at our retreat. We discuss what is working well and what needs improvement and set up working groups to address challenges we can improve in the lab. 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >We currently do not hold annual lab-wide feedback sessions. Lab members will be regularly asked if this format is deemed useful. If yes, it’ll be implemented in the future.
 

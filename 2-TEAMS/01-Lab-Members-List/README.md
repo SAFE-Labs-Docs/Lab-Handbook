@@ -31,7 +31,7 @@ A clear and current list of lab members allows prospective applicants to gauge t
 >Please find a list of past and current lab members here: https://torbenottlab.org/people/
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >A list and contact information of all current lab members as well as a list of lab alumni can be found [here](https://www.reinhardlab.org/team).
 

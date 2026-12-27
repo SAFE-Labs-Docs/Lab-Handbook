@@ -65,7 +65,7 @@ Crisis Hotlines: If you or someone you know is in immediate need of support, ple
 
 ### Czech Republic
 
->_[LabAllience_2026](https://lab-allience.natur.cuni.cz/Lab_Allience_projects/loneliness_fighter_brigade)_:
+>_[LabAllience_2026](https://web.archive.org/web/20260812022627/https://lab-allience.natur.cuni.cz/Lab_Allience_projects/loneliness_fighter_brigade)_:
 >
 >We propose two types of activities:
 >
@@ -118,7 +118,7 @@ Crisis Hotlines: If you or someone you know is in immediate need of support, ple
 >This is a division of people into nine personality types. I wouldn’t treat this as an exact science, but it can be helpful to read about the different types and see which of them you identify with (can be more than one). In research it is especially important to identify what it is that drives us and motivates us. This can differ between people and understanding what drives you can sometimes help understand how to get through the rough patches.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Mental health is an important topic – we want our colleagues to be happy and healthy. Making use of mental health infrastructure is strongly encouraged and the PI is always open to discussing necessary adjustments or breaks to improve the well-being of the team members and to ensure that they can successfully and healthily complete their PhD or projects. Lab members are encouraged to bring up any possible issues that are related to the work environment (hours, relationships with colleagues, uncertainty about professional future etc.) with the PI as early as possible. For personal issues that are not related to your work, the PI will usually not be the best person to contact as they are likely not qualified or might have conflicts of interest; for these cases, lab members should get in touch with the school psychologist. 
 >
@@ -229,7 +229,7 @@ Crisis Hotlines: If you or someone you know is in immediate need of support, ple
 >Mental well-being is crucial for personal and professional success, especially given the [prevalence of mental health challenges in academia](https://doi.org/10.1038/nbt.4089). High productivity doesn’t equate to overwork. Lab members are encouraged to manage their productivity responsibly and are not expected to exceed regular work hours. If you feel comfortable, Pablo encourages you to discuss any personal challenges that may affect your work during one-on-one meetings. If you need additional support, we encourage you to consider the following resources:  
 >
 >- [Free coaching for both students and staff members](https://health.cornell.edu/initiatives/campus-initiatives/well-being-coaching)
->- [Different types of counselling](https://health.cornell.edu/services/mental-health-care) available through Cornell Health
+>- [Different types of counseling](https://health.cornell.edu/services/mental-health-care) available through Cornell Health
 >- [Financial](https://finaid.cornell.edu/special-circumstances/emergency-funds) and [food access](https://scl.cornell.edu/residential-life/dining/about-dining/food-security/cornell-food-pantry) support ([more resources available](https://mentalhealth.cornell.edu/get-support/ithaca))
 > 
 >Many more available resources for both [students](https://mentalhealth.cornell.edu/get-support/ithaca) and [staff members](https://mentalhealth.cornell.edu/get-support/staff-faculty) are displayed on the Cornell Health website, organized by the level of distress and the nature of issues affecting you. Mechanisms may differ depending on whether you are a student or staff member, but they are available. Pablo is happy to help connect you with the help you need. 

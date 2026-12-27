@@ -54,7 +54,7 @@ Where the Reporting Party is told the outcome they will be asked to respect conf
 >If the complaint is against VG, please lodge complaint with the CES Workplace Wellness Committee of the CES (or at a higher level at IISc).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Under no circumstances do we support any form of bullying or harassment, whether verbal or physical. SISSA has multiple measures in place to report bullying and harassment, and to receive psychological support as well as help with possible actions and consequences. The following four routes can be taken if someone experiences bullying and harassment:
 >
@@ -187,6 +187,6 @@ Where the Reporting Party is told the outcome they will be asked to respect conf
 >
 >- If you aren't comfortable speaking to Malin:
 >    - contact the Lab Listener
->    - contact the graduate program coordinator: Judy Straub (UCSC) or Shaneika Nelson (Rutgers)
+>    - contact the graduate program coordinator: Nathalie Espinoza (UCSC) or Shaneika Nelson (Rutgers)
 >
 >_Adapted from [Pinsky Lab, how_we_work](https://github.com/pinskylab/how_we_work/blob/master/working_agreement.qmd), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)._

@@ -130,7 +130,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >You should aim to finish your PhD within three years with three first-author experimental research papers (experiments) written up into complete manuscripts. There is nothing magical about the number three, this is just one major experiment per year of the project, and is widely considered internationally as the gold standard for research productivity for PhDs: if you complete with three experimental papers in reputable journals (see other material on the topic of journals and what is a “good” journal) this is usually considered to be a good to excellent PhD thesis. The more the better, if everything goes well, but plan for three!
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Researchers in different roles will spend different amounts of time in the lab. Furthermore, technical challenges and other unknown or unforeseen aspects may delay projects. It is hence difficult to predict how many papers each team member will publish. As a rule of thumb, the following applies:
 >
@@ -573,7 +573,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >Produce at least 3 first-author publications during your Ph.D. (excluding Genome Announcements).
 
->_[WarnickGroup_2026](https://www.scp.byu.edu/mers/docs/Research_Assistant_Handbook.pdf)_:
+>_[WarnickGroup_2026](https://web.archive.org/web/20261207132754/https://www.scp.byu.edu/mers/docs/Research_Assistant_Handbook.pdf)_:
 >
 >Doctoral students recognize that developing scholarly products is their preeminent goal. They enthusiastically seek opportunities to present their work at professional conferences and publish their research findings in peer-reviewed venues; publishing one article per year is a minimum goal. Given that the average duration of doctoral programs completed by students in the department is about four years, a doctoral student should have at least four peer-reviewed publications, on average, at the time of program completion.
 

@@ -133,7 +133,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >Available funding depends on current grants and project goals and will be discussed with each researcher during hiring and onboarding. In general, funding for graduate students and postdoctoral researchers is available for at least 3 years. Typically, I will ask postdocs and graduate students, where appropriate, to apply for funding. I guide and support the grant writing process. This helps to crystalise their project approach and hypotheses, are valuable additions to a researcher's CV, and can provide additional funding for professional activities (e.g. travel).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >There are no (very few) Italian personal grants for postdocs. Hence, funding can come from one out of three sources: (1) Lab grant, (2) EU fellowship (MSCA etc.), (3) School funds. Since 2025, postdoc contracts are work contracts that include taxes, contributions to pension schemes etc. The details of these contracts will be communicated by HR. Postdocs can likely expect the following salaries and contract durations:
 >

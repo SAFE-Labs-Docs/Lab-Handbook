@@ -190,7 +190,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >As a student you can expect the following:
 >
->- individual meetings when needed (but not every week)
+>- individual meetings when needed (not always every week)
 >- lab meetings to show what you have done and hear about others' work
 >- access to important information and materials (but not necessarily huge GPUs)
 >- feedback on your project plan and implementation
@@ -321,7 +321,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 ### Czech Republic
 
->_[LabAllience_2026](https://lab-allience.natur.cuni.cz/charter19)_:
+>_[LabAllience_2026](https://lab-allience.natur.cuni.cz/en/charter-19?casChecked=1)_:
 >
 >2.5. By “properly supervising” PhD students, we mean that at the end of the PhD, the students should be able to (non-exhaustively): formulate hypotheses based on the thorough observation of a natural phenomenon, propose experimental approaches to test such hypotheses, reflect on the impact of obtained results, identify and not hide flaws, accept them, not be afraid to make mistakes, enjoy and participate in scientific debates, in general acquire scientific self-esteem, acquire a structured way of thinking, write a scientific article, present and teach scientific concepts in a clear way. By all means possible, one should help the student reach these skills and if the student fails to do so, one should be aware that the fault may lie equally or even more in the quality of the supervision provided, than in the student’s behavior or abilities.
 
@@ -392,7 +392,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >You will be assigned one of the planned projects, based on your interests and your background (project assignment will be a joint decision with you). For MSc students it will likely be a behavioral/fMRI study (as iEEG studies take longer than fMRI). PhD students - once you have gained experience in the lab and in scientific thinking, it is a good idea for you to suggest ideas for the next studies. It is not a requirement, and there are plenty of projects in the queue, but it is good practice if you are planning on conducting independent research in the future. Please apply for any relevant fellowships (note you will typically need to apply for these several months in advance). This is both beneficial for your cv and for the lab (as part of your stipend is covered).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Our team is composed of postdocs, PhD candidates, undergraduates and technicians. Each role comes with different responsibilities and training opportunities. These are outlined in a table accessible both in the public and internal [Lab Handbook](https://drive.google.com/file/d/1FVUqOQC4R48ENKyJsKzS7PNwspzAZaDL/view).
 
@@ -838,9 +838,9 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
->Our team may be composed of researchers with different roles at any given time: undergraduate students (whether enrolled at Cornell or visiting from elsewhere), graduate students at the Master's or PhD level, postdoctoral researchers, and research technicians or scientists. These roles, which may correspond to different career stages and seniority, typically come with different duties and responsibilities. The responsibilities of different lab roles are shaped by the distinct kinds of goals the role might have.
+>Our team may be composed of researchers with different roles at any given time: undergraduate students (whether enrolled at Cornell or visiting from elsewhere), graduate students at the Master's or PhD level, postdoctoral researchers, research technicians or scientists, and part-time affiliates. These members may be based at Cornell or work remotely due to their geographic location. The responsibilities of different lab roles are shaped by the distinct kinds of goals the role might have.
 >
->MsEE lab maintains [a lab mentorship philosophy statement](https://mseelab.org/mentorship.html) outlining more details on proposed structures, purposes, and expectations (including role duration and publication output) of MsEE Lab members.
+>MsEE Lab maintains [a lab mentorship philosophy statement](https://mseelab.org/mentorship.html) outlining more details on proposed structures, purposes, and expectations (including role duration and publication output) of MsEE Lab members.
 
 >_[NeuroAICenter-UOregon_2026](https://murraylab.uoregon.edu/philosophy/)_:
 >

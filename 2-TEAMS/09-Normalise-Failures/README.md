@@ -36,7 +36,7 @@ Research can be frustrating, with failures and falsified hypotheses outnumbering
 >Science is hard; apparent failure is commonplace and everyone makes mistakes. Good failure (not caused by inappropriate behavior) is celebrated and rewarded as much as successes. Keep in mind that no one is perfect, we’re all human, and in case of mistakes or failures the most important part is being honest, taking accountability, learning from your behavior, and moving forward. We share good failures at our annual retreat. 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >We currently do not hold annual lab-wide meetings targeted at normalizing failures. If this format is deemed useful by the lab members, it’ll be implemented in the future. Normalizing failures is part of daily interactions and during the weekly lab meetings, including reports of past/present failures of the PI.
 

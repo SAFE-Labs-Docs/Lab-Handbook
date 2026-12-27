@@ -62,7 +62,7 @@ Reference letters will be provided to lab members at request, but these requests
 >- If it’s a graduate school application season, send a list of university, department, their respective deadlines, the program (PhD vs Masters), etc all in a single email. I usually request students to create a google spreadsheet and share all the relevant information via a (editable) link, so that it can be easily updated by both of us.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Reference letters are important for job applications and for some summer school and travel grant applications. Lab members will receive a reference letter from the PI, unless the PI feels that it isn’t possible to write a positive letter (this will be openly communicated). Especially the first letter for a new lab member requires a lot of time to write. Hence, these are the general rules for requesting reference letters:
 >
@@ -242,7 +242,7 @@ Reference letters will be provided to lab members at request, but these requests
 
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
->Lab members should never shy away from requesting a recommendation letter. Pablo will communicate openly about what he is able to write and any difficulties in the timeline to submission, but supporting lab members' career opportunities is a key part of his role as an advisor and leader of MsEE Lab. Ideally, requests for reference letters should be made at least two weeks in advance of the deadline. Lab members should expect fair but honest evaluation of their performance and skills in the reference letters provided. Reference letters will only include statements and opinions that the lab member is already aware of, and Pablo will be candid about the contents of the letter. Lab members should provide Pablo with an up-to-date CV, information about the purpose of the letter and its intended audience, and any suggestions on content they may want to highlight. As a rule, any additional supervisors (for example, a postdoctoral researcher who has supervised a student) of the lab member will be invited to contribute and sign the requested reference letter.
+>Lab members should never shy away from requesting a recommendation letter! Pablo will communicate openly about what he is able to write and any difficulties in the timeline to submission, but supporting lab members' career opportunities is a key part of his role as an advisor and leader of MsEE Lab. Ideally, requests for reference letters are made at least two weeks in advance of the deadline. Lab members should expect fair but honest evaluation of their performance and skills in the reference letters provided. Reference letters will only include statements and opinions that the lab member is already aware of, and Pablo will be candid about the contents of the letter. Lab members provide Pablo with an up-to-date CV, information about the purpose of the letter and its intended audience, and any suggestions on content they may want to highlight. As a rule, any additional supervisors (for example, a postdoctoral researcher who has supervised a student) of the lab member will be invited to contribute to and sign the requested reference letter.
 
 >_[NicholGroup_2026](https://sites.rochester.edu/nichol/wp-content/uploads/2024/05/lab_manual.pdf)_:
 >

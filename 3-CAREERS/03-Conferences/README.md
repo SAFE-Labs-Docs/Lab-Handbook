@@ -198,7 +198,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >Additionally, PhD students and postdocs have travel allowances. PhD students receive \$2000 for travel following submission of their research proposal and \$2250 following submission of their interim report. For postdocs, the annual allowance is \$2000 yearly and the calendar year starts on 1 October.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Attendance at conferences is a crucial part of science to build networks, to learn about new fields, the obtain the latest updates, to disseminate results and to find new positions. Lab members are encouraged to attend conferences – conference attendance time is work time! As a rule of thumb, lab members should present at least a poster if they want to attend a conference, but exceptions can be discussed. PhD candidates and postdocs are also requested to plan ahead far enough so that there is time to apply for travel grants. Details can be found as well in section “Equal access to resources”.
 
@@ -400,7 +400,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 ### Switzerland
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Guidelines/Rules-in-Brief)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >One of the perks of academia is occasional travel to share findings, collaborate and network. Unfortunately, traveling is not free, and has to be funded somehow. Decisions on travel should be taken with an eye on your core work and on financial constraints. Here are the main cases:
 >

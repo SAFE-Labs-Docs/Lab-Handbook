@@ -39,7 +39,7 @@ Visa costs when joining the lab from outside the UK vary by the applicant's citi
 >Visa availability and support is a complex topic since this depends on the type of position and country of origin. Please consult these information (https://hic.hu-berlin.de/en/berlin-perspectives/practical_information) and the institue’s international office here (https://www.international.hu-berlin.de/en). It might be possible to cover visa cost, which can be discussed during interviewing, hiring, and onboarding.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >See section “Onboarding” for information. Briefly, all Visa related questions are handled by the student secretariat (for PhD students) or the mobility office (for all other researchers). PhD students hired through the graduate school are entitled to a relocation contribution (500 Euro for EU members, 1000 Euro for overseas), a living expenses contribution (150 Euro per month) and a contribution to a personal laptop (400 Euro). For postdocs, relocation contributions can only be paid if the postdoc is paid by external funds (grants, fellowships). Whenever this is the case, we commit to the legally possible contributions (500 for EU, 1000 for overseas).
 

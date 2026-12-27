@@ -94,9 +94,11 @@ The decision to recruit an applicant should depend on clear selection criteria t
 ### Canada
 >_[BowdishLab_2026](https://www.bowdish.ca/lab/faq/)_:
 >
->In general I will have very few “ready-funded” positions for post-docs. All interested post-docs will be required to find their own funding in the foreseeable future; however, if you are interested in working in my lab, you are welcome to contact me. You will be asked to present your current work to my group, meet with both me and my lab and I will require a c.v., statement of research interests, plan for obtaining external funding and references.
+>In general I will have very few “ready-funded” positions for post-docs and the general process is to work with potential applicants to write a fellowship application.
 >
->Criteria are as follows: 1) Thesis students must have applied lab experience. This may take the form of applied courses (e.g. Biochem 2L06, Inquiry in Biochemical Techniques) or in prior lab experience. Unfortunately the pace in my lab is not suitable for students who do not have basic lab experience (i.e. pipetting, making molar solutions, DNA & protein electrophoresis). 2) You must take 3rd & 4th year immunology courses either prior to or concurrent with your thesis project. I expect that undergraduate students will be a productive member of my team and an integrated member of our department. As such, they are expected to participate at lab meetings, attend departmental seminars and think critically about their research.
+>If it sounds like my lab might be good fit for your career growth, I will reach out to have a 30 min Zoom meeting (if you are outside of the Hamilton area, or in person if you are local) to ascertain whether our research interests are aligned. After that, the next step will be to present your current work to my team at one of our lab meetings, and meet with members of my team without me (so you can ask questions about what I’m like to work with).
+>
+>Criteria are as follows: 1) Thesis students must have applied lab experience. This may take the form of applied courses (e.g. Biochem 2L06, Inquiry in Biochemical Techniques) or in prior lab experience. Unfortunately the pace in my lab is not suitable for students who do not have basic lab experience (i.e. pipetting, making molar solutions). 2) You must take 3rd & 4th year immunology courses either prior to or concurrent with your thesis project. I expect that undergraduate students will be a productive member of my team and an integrated member of our department. As such, they are expected to participate at lab meetings, attend departmental seminars and think critically about their research.
 >
 >I do not accept volunteers in the lab. My philosophy is that if you are doing valuable work for me then you deserve to get paid/get academic credit for that work and if you are not doing valuable work, then you should not be in the lab. Undergraduate volunteers can’t contribute enough time to do anything other than washing up or filling tip boxes, which is not a valuable contribution to my research or your c.v.. Because I have a large lab and am actively involved in mentoring my own and other trainees, I do not have the time to effectively supervise volunteers and I would rather students have a good experience in another lab. Under rare circumstances I will host individuals who want to learn a specialized skill or technique on a volunteer/collaborative basis.
 
@@ -195,7 +197,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 >Generic emails may not receive a response.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Hiring should not depend on personal biases, applicant names or other similar aspects. On one hand, the Italian recruitment system restricts to some degree the possibility for e.g. blind screening; on the other hand, academic work is based on often long hours in very close collaboration and hence, to some degree, personality and “fit” are important criteria to make sure that the new team member is happy but also that the existing team dynamics aren’t interrupted. In summary, to hire fairly and equitably is not easy. Given those considerations, the steps that are taken by the PI to make hiring as fair as possible are the following:
 >
@@ -554,7 +556,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 
 >_[DossGollinLab_2026](https://dossgollin-lab.github.io/joinus/phd.html)_:
 >
->If there’s good alignment based on your submission, I’ll send a few papers that give a sense of what the group does. Read them and tell me what you thought: what caught your attention, what you’d want to do differently, what you didn’t follow. I’m not asking whether you can summarize a paper – AI tools do that well. I want to know what you’re excited about and how you think.
+>If there’s good alignment based on your submission, we’ll send a few papers that give a sense of what the group does. Read them and tell us what you thought: what caught your attention, what you’d want to do differently, what you didn’t follow. We’re not asking whether you can summarize a paper – AI tools do that well. We want to know what you’re excited about and how you think.
 
 >_[KampmannLab_2026](https://kampmannlab.ucsf.edu/join-us)_:
 >
@@ -590,7 +592,7 @@ The decision to recruit an applicant should depend on clear selection criteria t
 
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
->Applicants intending to join MsEE Lab will be interviewed by Pablo and all current long-term (non-undergraduate) lab members before any decisions are made. Prospective graduate students must apply to a Cornell Graduate Field, where they may be interviewed by Pablo and carry out a research rotation in the lab to consider joining. Other types of positions apply to Pablo directly. Postdoctoral candidates should expect to present their previous research in a talk, either remotely or in person, depending on lab finances and candidate location. All candidates should provide a CV and expect it to be shared with lab members. Pablo will gather feedback from all lab members individually and confidentially. Pablo will present the conclusions gained from this process and the resulting decision to the group. The timeline for this decision will be communicated to the applicant promptly.
+>Applicants intending to join MsEE Lab will be interviewed by Pablo and all current long-term (non-undergraduate) lab members before any decisions are made. Prospective graduate students must apply to a Cornell Graduate Field, where they may be interviewed by Pablo and carry out a research rotation in the lab to consider joining. Other types of positions apply to Pablo directly. Postdoctoral candidates present their previous research in a talk, either remotely or in person, depending on lab finances and candidate location. Candidates provide a CV to be shared with lab members. Pablo will gather feedback from all lab members individually and confidentially. Pablo will present the conclusions gained from this process and the resulting decision to the group. The timeline for this decision will be communicated to the applicant promptly.
 
 >_[RykerResearchLab_2026](https://katherineryker.notion.site/Graduate-Expectations-3c25010312a3449998b913f6681c0c45)_:
 >

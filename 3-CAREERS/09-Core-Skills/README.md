@@ -32,7 +32,7 @@ Researchers often focus on scientific progress and neglect the development of co
 >Progress on core skills are discussed annually. Each lab member and the PI discuss and agree on a plan to promote core skills tailored to each lab member's individual and career needs such as support from lab members or additional training (e.g., winter/summer schools). The PI supports making use of external training promoting the project. 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Core skills such as team/time management, feedback, writing, and presentations are crucial to a scientific career. Many of these are addressed during daily interactions. For instance, the PI commits to giving extensive and comprehensive feedback on writing tasks, giving presentations is practiced during regular lab meetings and specifically when a public presentation is coming up, and lab members are encouraged to attend courses on management, writing and communication. 
 >

@@ -84,7 +84,7 @@ We believe that diversity is a resource to harness, and we strive to create a ps
 >Yes, absolutely. We have had one intern from France who even published a paper with us (reference). Take a look at the following website to know the procedure, including deadlines for applications (which are often not the same as the deadline for Indian nationals).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/team)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/team)_:
 >
 >We believe that diversity is a resource to harness, and we strive to create a psychologically safe environment where disruptive points of view are valued. Thus, to foster a diverse and inclusive environment; we discuss aspects of equity and inclusion; we discuss any cultural needs at onboarding, and encourage lab members to share crucial cultural events and festivities; and, we promote diversity in science by selecting journal club papers from a diversity of voices. To maximize everyone’s wellbeing and opportunities, we take steps and provide resources concerning work time flexibility, maternity/paternity, and cultural and financial needs. We hope that these policies will encourage individuals from different cultural, socioeconomic, gender, and geographical backgrounds to join.
 

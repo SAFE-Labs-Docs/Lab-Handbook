@@ -350,7 +350,7 @@ Shared resources (presentations, protocols, plasmid DB, reagents, freezers/LN2, 
 
 ### Switzerland
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Lab_Manual/Lab_Manual_06)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >MS OneNote for Project Documentation
 >
@@ -450,7 +450,7 @@ Shared resources (presentations, protocols, plasmid DB, reagents, freezers/LN2, 
 >- **Github:** data acquisition and analysis code, CAD files
 >- **Server:** raw and preprocessed data, analysis. Data should be organized consistently across all your data and projects and explained in a README file in your server folder. Modified raw data must be stored as copies and the original left untouched. Data should be converted to non-proprietary formats (meaning the file can be opened without paying for a software license).
 >- **ABED:** all metadata, inventory, physical locations of stocks and samples
->- **Dropbox/OneDrive:** I will share a Dropbox folder with everyone and ask you to add figures, presentations, or writing to it when we are working together on something. I find it’s often easier to work on early drafts of papers as a single Google doc, so all authors can work simultaneously, then migrate them to Word documents for formatting and submission.
+>- **OneDrive/Google Drive:** Each project has its own folder in the lab’s OneDrive. Add figures, presentations, or writing to it when we are working together on something. I find it’s often easier to work on early drafts of papers as a single Google doc, so all authors can work simultaneously, then migrate them to Word documents for formatting and submission.
 >- **Fridge:** brains and slides
 >
 >**Other recommended tools:**
@@ -740,7 +740,7 @@ Shared resources (presentations, protocols, plasmid DB, reagents, freezers/LN2, 
 >2. Data collection notebook (XUV and tUV/Vis separate notebooks): Data collected from the laser lab
 >3. Synthesis notebook : You are expected to thoroughly note down your experiments in your lab notebook and leave it when graduating.
 
->_[WarnickGroup_2026](https://www.scp.byu.edu/mers/docs/Research_Assistant_Handbook.pdf)_:
+>_[WarnickGroup_2026](https://web.archive.org/web/20261207132754/https://www.scp.byu.edu/mers/docs/Research_Assistant_Handbook.pdf)_:
 >
 >8. Label all data and plots clearly, including units for all axis labels, in every document you create. Include a title or caption that has the date, identifies what was being measured, and clearly describes where the data came from. Use a large font size so that text is legible when the plot is published in a thesis or paper.
 >

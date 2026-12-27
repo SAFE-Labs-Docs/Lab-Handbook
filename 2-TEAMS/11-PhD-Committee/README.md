@@ -54,7 +54,7 @@ NOTE: Some institutions already implement this process (e.g. "PhD Committee"), o
 >Every PhD student is supervised by a PhD committee comprising the direct supervisor (usually myself) and at least two additional committee members. The PhD committee meets annually to provide feedback on the student's progress. Please find specific rules and regulations regarding composition, meeting frequency, and documentation requirements on the respective PhD program's website, for example, for the [BCCN Berlin's PhD program](https://www.bccn-berlin.de/doctoral-program-structure.html). 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Two types of feedback and steering measures are in place:
 >

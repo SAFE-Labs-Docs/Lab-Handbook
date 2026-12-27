@@ -29,7 +29,7 @@ This consists of three **required** steps:
 >Our lab is committed to foster a positive, inclusive lab culture. Torben contributed to SAFE Labs, an initiative to start Safe and Equitable Labs by commiting to 30 action items distilled into a Lab Handbook. We have implemented these guidelines in our lab. You can find the public part of the Lab Handbook [here](https://torbenottlab.org/safe-labs/).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >The importance of a positive work culture for wellbeing and productivity has become increasingly evident in recent years, but academic science still has a negative reputation in this area. [Here you can find our Lab Handbook](https://drive.google.com/file/d/1FVUqOQC4R48ENKyJsKzS7PNwspzAZaDL/view?usp=sharing) that contains detailed expectations and commitments by Katja, the PI of the lab. It is the basis for safe, fair, equitable, and informed interactions within the lab. A more detailed version is shared among current lab members.
 >
@@ -56,5 +56,5 @@ This consists of three **required** steps:
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->Our lab manual implements the 30 guidelines outlined in the [SAFE Labs Handbook](https://github.com/SAFE-Labs-Docs/Lab-Handbook).
+>Our lab manual implements the 33 guidelines outlined in the [SAFE Labs Handbook](https://github.com/SAFE-Labs-Docs/Lab-Handbook).
 

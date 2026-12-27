@@ -250,7 +250,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >There may be times where you work less than usual due to illness, personal issues or any other reason. This is fine, science is not a 9-17 job, and typically there will be other periods of time when you find yourself working extra hours. But if you see this goes on for a while, talk to me and we can think of ways to improve matters.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Experimental science rarely fits into a 9-5 schedule. Experiments might take longer, trouble shooting may cause delays, or urgent deadlines require longer working hours. 
 >
@@ -424,7 +424,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >
 >This means either being present in your office or being responsive to messages or calls when you are working from home. It does not mean that you are glued to your screen at all times.
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Lab_Manual/Lab_Manual_05)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >Single-day absences (personal days, long weekends): At least 2 weeks’ advance notice
 >

@@ -63,7 +63,7 @@ The above policies pertain to communal lab resources. Individuals with their own
 >We use our shared Google calendar to schedule shared equipment. Challenges with using and sharing our equipment are regularly discussed at lab meeting and re-organizing equipment is a regular item at our annual retreat. In addition, feel free to bring up any issues regarding equipment use and scheduling with your PI. Remember that you are responsible to leave equipment clean and functional after use. Immediately bring up equipment issues with the team. 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >It is important to us that all team members have access to the lab resources they need. Essential courses (animal licenses) and essential equipment (e.g. a powerful data processing computer) are guaranteed and paid for by the school/lab. Fair does not always mean equal since team members might have different contracts, personal resources, responsibilities and work-related needs. Lab and school resources (equipment, consumables) are accessible to everyone and will be allocated based on project needs without favoritism. Expenses, including for conferences and courses, are documented and visible to all lab members. We do not strive to guarantee the same amount of money to every member since certain events are much more costly than others, but to guarantee equal access to opportunities that are relevant to each member. Members with external funding (travel grants, bench fees from personal grants) may be able to attend more events, have more independence in their decision of which events to attend and/or might have exclusive access to equipment they bought with their grants. If a lab member feels unfairly treated, please raise the issue promptly as described in the section “Lab and inter-personal issues”. As a rule of thumb, the following applies:
 >
@@ -146,10 +146,12 @@ The above policies pertain to communal lab resources. Individuals with their own
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->Everyone contributes equally to keeping the lab running.
+>Everyone contributes to keeping the lab running. We contribute equally to building and tending our lab garden together. If you feel you are carrying too much of the load or that someone else isn’t doing their share, talk to me about it.
 >
->- All tools, equipment, consumables, and lab spaces are shared, except for desks. Sign up for shared rooms and equipment in timely manner on the “rooms and equipment” calendar. Reset the space when you’re done or label as a work in progress.
->- We collectively keep the inventory up-to-date to prevent duplicates. Order replacement inventory at least before we reach 2 week’s supply, to allow for shipping time.
+>- All tools, equipment, consumables, and lab spaces are shared, except for desks.
+>- Sign up for shared rooms and equipment in timely manner on the “rooms and equipment” calendar. Sign up only if you’ll use them, and post to Slack when you don’t need them anymore.
+>- We collectively keep the inventory up-to-date to prevent duplicates.
+>- We share materials, so inventory should be kept stocked. Order replacement inventory at least before we reach 2 week’s supply, to allow for shipping time.
 >- We have an annual lab clean-up in December that everyone is expected to participate in. We use this time to reorganize shared inventory, toss or rehome items no longer in use, and agree on where things should live.
 
 >_[CognAcLab_2026](https://ivrylab.berkeley.edu/files/CognAc%20LAB%20POLICIES%20July2025.pdf)_:

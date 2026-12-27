@@ -168,7 +168,7 @@ All lab members are expected to maintain a professional attitude of integrity, a
 >- Lab members from different countries – living in a different country, with a different culture, can be challenging. A prime example is that Israelis (including myself) tend to be more direct than people in other countries, or add less pleasantries to emails, and this can come off as insulting at times. If you feel the styles of myself or others in the lab is too direct, please let me know and together we can think how to make you feel more comfortable.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >What I expect from my lab members: 
 >

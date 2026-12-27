@@ -57,7 +57,7 @@ Having (at least) an annual 1-on-1 meeting with each lab member dedicated to exc
 >Seek critical feedback on your progress from me – once in three months in the initial stages for a PhD student, later on, it can be more spread out. But do it at least once a year. You should also talk anyone else you deem fit — for example with your committee members. If you do not ask for critical feedback, no one will offer you.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >All lab members have 1o1 meetings with the PI as illustrated in the section "Regular meetings". In addition, at the end of each year, the PI meets with every lab member separately to provide mutual feedback and discuss future plans. These meetings follow a structured outline, require preparation on both the PI and team member side, and ensure that feedback is constructive and bidirectional.
 

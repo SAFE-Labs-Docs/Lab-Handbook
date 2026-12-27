@@ -95,7 +95,7 @@ I understand that people decide to leave the lab for different reasons, and may 
 >
 >As a research supervisor, I am therefore generally only interested in engaging and investing in research that is publishable in the international peer-reviewed scientific literature. An exception is research that forms a pilot- or exploratory study. Accordingly, I ask students to commit to seeing publications through to completion, whether the students intend to pursue research careers or not. This commitment usually requires time after graduation, for which I will make every effort to compensate you.
 
->_[VORTEXLab_2026](https://github.com/uw-vortex/VORTEX-handbook/blob/master/04-policies.md)_:
+>_[VORTEXLab_2026](https://github.com/uw-vortex/VORTEX-handbook/blob/master/05-publishing-policy.md)_:
 >
 >Another difficult situation commonly encountered by students is how to manage the publishing process after you have completed your degree and have moved onto new jobs or opportunities outside the academic environment. Most importantly, every opportunity will be given to lead graduate students to get first author publications resulting from their thesis work. The following guidelines are to help move this process forward and outlines contingency plans in the event this process does not become feasible:
 >
@@ -143,14 +143,14 @@ I understand that people decide to leave the lab for different reasons, and may 
 >
 >Well in advance, start organizing the data you have in your personal directory. Move everything relevant to the appropriate directories in Lab-Shared, along with detailed READMEs, and delete any files that won’t be needed. When you leave, your home directory should be empty. When organizing the data – give your project a name and within each relevant directory (project documentation, analysis code, etc.) create a sub-directory with the project name and your initials appended at the end. Your full name (and, if possible, a non-huji email) should be in the README so we know who to contact if needed.
 >
->- Leave the lab Slack and Zotero (ask Aya about this).
+>- Leave the lab and Zotero (ask Aya about this).
 >- If you have an adobe license in your name – transfer it to someone else in the lab (ask the lab manager about this)
 >- Return the chip to the administration
 >- Get in touch with the lab manager for official termination of the position. There are things that MUST be dealt with on the administrative side, such as updating HR (and potentially signing relevant forms).
 >- If you are on the ERC budget, make sure you have properly filled all the ERC timesheets (if you are unsure how to verify you have done this, check with the lab manager).
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >It is normal that people will leave the lab, either because they have finished their project, or because they’ve found a new opportunity or for personal reasons. Lab members are encouraged to talk to the PI as soon as they consider leaving the lab. It will not be held against anyone if they want to leave, instead, the PI is dedicated to providing support in planning the next steps or to finding solutions in case the leave is due to health/personal reasons. Once someone has decided to leave, the following steps need to be taken:
 >
@@ -211,7 +211,7 @@ I understand that people decide to leave the lab for different reasons, and may 
 
 ### Switzerland
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Lab_Manual/Lab_Manual_11)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >Transfer all code repositories to lab Git if they were developed privately
 >
@@ -223,7 +223,7 @@ I understand that people decide to leave the lab for different reasons, and may 
 >
 >Provide a list of papers you plan to wrap up, and timelines (but hopefully all are done!)
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Lab_Manual/Lab_Manual_08)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >When leaving the lab with unfinished manuscripts you must be aware of the following considerations:
 >

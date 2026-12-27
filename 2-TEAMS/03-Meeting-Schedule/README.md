@@ -60,11 +60,11 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >2. What obstacles have you encountered?
 >3. What is your next step?
 >
->Purpose: (1) to gain an understanding of how everybody in the lab is going with their project, and (2) to determine if anybody requires individual meetings. Status meetings will be _only 30 minutes_ (approx 3 minutes each).
+>Purpose: (1) to gain an understanding of how everybody in the lab is going with their project, and (2) to determine if anybody requires individual meetings. Status meetings will be _only 30-45 minutes_ (approx 5-10 minutes each).
 >
->On-demand individual meeting (&le; 30 minutes)
+>On-demand individual meeting (30 minutes)
 >
->This is an **individual** meeting, either online or in-person. Book a time through Microsoft Bookings. These will have a specific goal e.g.:
+>This is an **individual** meeting, either online or in-person. Book a time through Microsoft Bookings, or with Charles on Outlook. These will have a specific goal e.g.:
 >
 >- talk about possible solutions to problem X
 >- fix technical issue Y
@@ -152,7 +152,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 >_[CCMLab_2026](https://ccmlab-ubc.github.io/lab-manual/lab-manual/whats-expected/)_:
 >
->We have weekly 1.5 hour lab meetings. Everyone is expected to attend and, more importantly, participate. Participation can come in many forms, including asking questions, presenting, and providing feedback. At a bare minimum, participation means being present and not being distracted by your phones, emails, texts, etc., out of respect for the speaker and everyone else attending.
+>We have weekly 1.5 hour lab meetings. Everyone is expected to be there on time and participate. Participation can come in many forms, including asking questions, presenting, and providing feedback. At a bare minimum, participation means being present and not being distracted by your phones, emails, texts, etc., out of respect for the speaker and everyone else attending.
 >
 >We'll usually set aside time at the beginning of the meeting to catch up on everyone's projects. Each week, a different member will lead the meeting. We'll likely alternate between project discussions and journal club. However, we'll also have dedicated weeks for practice talks for conferences and other science-related topics, such as best practices for coding, peer reviewing each other's writing, and other ideas that we come up with.
 
@@ -330,7 +330,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >How to schedule meetings: You have access to my calendar where you can see when I am free. You can send an invite for a meeting in free slots. I prefer, when possible, to hold meetings after lunch, 12:30-16:00. There is no need to email me in advance to ask if it’s ok to schedule a meeting, it’s always ok. In the meeting invite please add your name to the title. If you need to cancel a meeting, please let me know sufficiently in advance when possible.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >We have three types of regular meetings:
 >
@@ -1096,13 +1096,13 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
 >
->**Weekly general lab meetings**: Lab meetings will occur weekly at a time voted on by all lab members at the start of each academic term. A meal will be provided to all in-person participants. Lab meetings will be carried out jointly with [the Harimoto Lab](https://www.harimotolab.com/) for the time being. The following proposed format is subject to change pending discussion with Prof. Harimoto.
+>**Weekly general lab meetings**: Lab meetings will occur weekly at a time voted on by all lab members at the start of each academic term. A meal will be provided to all in-person participants.
 >
 >1. Lab meetings will begin with a discussion of announcements and news (~5 minutes). 
 >2. Next, any topics requiring lab discussion will be addressed (~10 minutes). If the topic requires more than 10 minutes of discussion, a separate meeting with those involved will be scheduled to address the issue. 
->3. The bulk of the lab meeting (45–60 minutes) consists of a lab member presenting an informal progress report on their research on a rotating schedule. These reports should succinctly introduce your project, highlight the main research questions, and focus on recent achievements and challenges. This allows for productive group discussions to advance your project. Progress report presentations are accessible via our lab’s shared resources.  Presenters should expect frequent questions and interaction.
+>3. The bulk of the lab meeting (45–60 minutes) consists of a lab member presenting an informal progress report on their research on a rotating schedule. These reports succinctly introduce a project, highlight the main research questions, and focus on recent achievements and challenges. This allows for productive group discussions to advance a lab member's project. Progress report presentations are accessible via our lab’s shared resources. Frequent questions and interactions by all attendees are welcome and encouraged!
 >
->**One-on-one meetings**: Pablo runs weekly one-on-one meetings with each lab member, typically lasting 45 minutes. These meetings are designed to support lab members in achieving their goals in scientific and career development, including the successful implementation of research projects. The structure of these meetings involves setting and reviewing goals for research projects and the lab member's career at MsEE Lab. Pablo will also ask for feedback on mentorship strategy. Pablo is also available for additional (or fewer) meetings upon request.
+>**One-on-one meetings**: Pablo runs weekly one-on-one meetings with each full-time lab member, typically lasting 45 minutes. These meetings are designed to support lab members in achieving their goals in scientific and career development, including the successful implementation of research projects. The structure of these meetings involves setting and reviewing goals for research projects and the lab member's career at MsEE Lab. Pablo will also ask for feedback on mentorship strategy. Pablo is also available for additional (or fewer) meetings upon request.
 
 >_[NicholGroup_2026](https://sites.rochester.edu/nichol/wp-content/uploads/2024/05/lab_manual.pdf)_:
 >

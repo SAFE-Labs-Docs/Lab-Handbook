@@ -35,7 +35,7 @@ Economical use of equipment: when possible and not detrimental our instruments, 
 
 ### Czech Republic
 
->_[LabAllience_2026](https://lab-allience.natur.cuni.cz/charter19)_:
+>_[LabAllience_2026](https://lab-allience.natur.cuni.cz/en/charter-19?casChecked=1)_:
 >
 >4.1. Given the global climate changes we are currently facing, it is irresponsible to use scientific meetings and collaborations as ways to perform tourism. We certainly acknowledge that meeting in person favors scientific stimulation, but a conference should not be chosen based on its remote exotic location, as carbon-footprint-wise, the price to pay for participating is not worth the scientific value. Some of us restrict our scientific travels to their own continent, but one should decide for oneself to what extent one is ready to sacrifice scientific tourism.
 >
@@ -89,7 +89,7 @@ Economical use of equipment: when possible and not detrimental our instruments, 
 >Where possible and feasible, we commit to commuting by foot, bike or public transport and choose local or online conferences over long-distance ones that require flights. We consider the carbon footprint of our activities and consider these prior to deciding whether to attend a conference. We reduce waste in general and paper waste by sharing printed articles and books. At events that we organise, we provide vegetarian catering options and encourage low-carbon travel options.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Research consumes a lot of energy and produces a lot of waste. While this cannot always be avoided for experimental or safety reasons, we have rules in place to minimize our footprint as much as possible:
 >

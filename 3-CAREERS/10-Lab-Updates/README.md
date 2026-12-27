@@ -28,7 +28,7 @@ Lab members are often considering academia as a potential career. It informs tha
 >At the annual retreat, I update the lab about the state of the lab, management challanges, grant and financial situations, and equipment. We also discuss how I or the team can address management challenges. 
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Several mechanisms are in place to update all team members on lab management issues (responsibilities of lab managers, funding situation, costs etc.):
 >

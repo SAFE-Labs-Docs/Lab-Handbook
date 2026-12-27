@@ -72,7 +72,7 @@ Recording the key outcomes of each 1-on-1 meeting immediately after it takes pla
 >Meeting summaries: Please keep a meeting summary file we can both access, and add a summary after each meeting, including decisions we reached regarding the project (and the rationale) and the action points until the next meeting. Your future self will thank you.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >All lab members are requested to send a short summary email to the PI after each 1o1 meeting. These can be bullet-point style but should contain concrete plans/agreements/outcomes. This format ensures that there’s a paper trail of what has been discussed and agreed on, but also that the PI and the lab member have the same understanding of the discussed matter.
 
@@ -160,7 +160,7 @@ Recording the key outcomes of each 1-on-1 meeting immediately after it takes pla
 
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->Please summarize what we talked about in a brief Slack message to me within a day after the meeting. This helps me keep track of everyone’s progress and ensure that we’re on the same page.
+>Please summarize what we talked about in a brief Slack message (a few bullet points) to me within a day after the meeting. This helps me keep track of everyone’s projects and ensure that we’re on the same page. Paste this summary into a Google doc that you share with me, so we have a record of our meetings over time.
 
 >_[BarberLab_2026](https://www.annikabarberlab.com/barber-lab-manual)_:
 >
@@ -229,7 +229,7 @@ Recording the key outcomes of each 1-on-1 meeting immediately after it takes pla
 
 >_[MsEELab_2026](https://mseelab.org/handbook.html)_:
 >
->All meetings start with a brief overview of the meeting agenda. Pablo will take notes of meetings and share them with participants through Google Docs. Other participants are encouraged to take notes of their own and/or complement the Google Doc to clear any misunderstandings. If a participant would like to record the meeting or use a note-taking app, they may do so with the consent of all other participants. Meetings (and notes) include agreed-upon action items to prioritize before the next meeting. These action items are set by participants through backwards design by reviewing the goals of the participants or group present and setting a course of action towards them.
+>All meetings start with a brief overview of the meeting agenda. Participants are encouraged to take notes of their own and are welcome to share them with Pablo and other attendees to clear any misunderstandings. If a participant would like to record the meeting or use a note-taking app, they may do so with the consent of all other participants. Meetings (and notes) include agreed-upon action items to prioritize before the next meeting. These action items are set by participants through backwards design by reviewing the goals of the participants or group present and setting a course of action towards them.
 
 >_[VuraWeisLab_2026](https://xuv.scs.illinois.edu/Vura-Weis%20Group%20Policy_v7.pdf)_:
 >

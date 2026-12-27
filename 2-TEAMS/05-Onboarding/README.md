@@ -301,7 +301,7 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 >- You’ll need a chip to enter the lab (which you should remember to return when you finish the position)
 >- People in the lab work on PCs and connect to the lab linux for more computational work. To connect to the linux, a user must be opened (check the how-to section on how to connect to the linux). This will also create a home for you on the lab storage and give you access to the lab’s shared directories. It is best to do this as soon as possible, so you have access to the lab storage and linux straight away.
 >- Send the lab manager your picture, so they can add you to the lab website.
->- Join the lab slack and Zotero (first join slack and Zotero in general, then send Aya the email you used to join and to ask to be added to the lab slack workspace and lab zotero).
+>- for Msc and PhD students only: Join the lab Zotero then send Aya the email you used to join and to ask to be added to the lab Zotero.
 
 >_[TiroshLab_2026](https://github.com/tiroshlab/lab-book/blob/master/04-joiningAndLeavingProtocol.Rmd)_:
 >
@@ -317,7 +317,7 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 >10. Instructions for setting up EVPN so that you can access the server and other Weizmann resources remotely can be found here: https://www.weizmann.ac.il/WIT/remote-connection-f5-client-vpn-windows-10
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >Starting in a new lab, and potentially in a new city and country, is stressful. We have several procedures in place to help with this process.
 >
@@ -398,7 +398,11 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 
 >_[UraiLab_2026](https://anne-urai.github.io/lab_wiki/)_:
 >
->When your contract starts, you will get a LU account (email address, card for printing/library etc). Anne will add you to the Google lab calendar (where you can see lab events, talks etc). Anne will add you to the _CoCoSys lab teams_. This is the main communication channel for the lab, where we also store shared files: posters, templates, forms. We will schedule an onboarding session, specifically to together write our _Mentoring agreement together_, ideally in the first weeks of you joining the lab.
+>When your contract starts, you will get a LU account (email address, card for printing/library etc) through our secretariat.
+>
+>- Anne will add you to the _CoCoSys lab teams_ environment. This is the main communication channel for the lab (with a channel per project), where we also store shared files: posters, templates, forms.
+>- Anne will give you access to the lab calendar, see this message for instructions.
+>- We will schedule an onboarding session, specifically to together write our _Mentoring agreement together_, ideally in the first weeks of you joining the lab.
 
 ### Singapore
 >_[CognitionXLab_2026](https://cognition-x-lab.github.io/resources/)_:
@@ -503,7 +507,7 @@ Unless I am travelling, we will have our first 1-on-1 meeting during your first 
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->A complete and frequently updated onboarding checklist is on the lab wiki.
+>For more detailed operating procedures, such as onboarding instructions and how to access lab resources, see their respective pages in the lab wiki.
 
 >_[BenjaminChungLab_2026](https://jadebc.github.io/lab-manual/getting-started.html)_:
 >

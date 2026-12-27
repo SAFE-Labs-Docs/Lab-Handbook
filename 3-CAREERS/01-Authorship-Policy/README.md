@@ -43,9 +43,9 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 >* **Writing -- original draft** - Preparation of the initial draft.
 >* **Writing -- review and editing** - Critical review, commentary or revision.
 >
->The standard for authorship on any research publication from the PALM Lab is to have adequate involvement in **at least one** of the above roles, with the following as minimum requirements:
+>The standard for authorship on any research publication from the PALM Lab is to have adequate involvement in **at least two** of the above roles, with the following as minimum requirements:
 >
->* **Investigation** - The researcher was responsible for data collection of at least a third (1/3) of the sample size in any experiment. (Assistance with EEG preparation does not count towards this.)
+>* **Investigation** - The researcher was responsible for data collection of at least a 1/*n* of the sample size in any experiment, where *n* is the number of experimenters.
 >* **Validation** - Conducted code review at least once, producing a report on the computational reproducibility of the results and experiment.
 >* **Writing** - Provided comments or suggestions that both the first author and William agrees made a significant impact on the communication of the ideas or results. That is, the review went beyond grammatical edits or syntax changes.
 
@@ -224,7 +224,7 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 >In general, such students will qualify to be authors on lab manuscripts if they contribute substantial technical and analytical inputs that helped, for example, (a) generating a figure or a table, or (b) designing and setting up the experiment, or (c) substantial data collection. It is also important to contribute, even if in a minor way, towards manuscript preparation. In addition, it is expected that they understand and broadly agree with its interpretation along with the bigger context of the paper, even if the idea was not their own.
 
 ### Italy
->_[ReinhardLab_2025](https://reinhardlab.org/philosophy)_:
+>_[ReinhardLab_2025](https://www.reinhardlab.org/philosophy)_:
 >
 >It is impossible to do modern neuroscience alone. Techniques are too difficult, algorithms too complicated for one person to be able to do everything. In our lab, PhDs and postdocs will have their main project, but everyone will be involved in at least one additional project by contributing specific expertise. Hence, papers with only 2 authors (First + PI) will be impossible or at least extremely rare. We also don’t believe in authorship gatekeeping or that papers are worth less if there are more authors. The following steps are taken for transparent authorships:
 >
@@ -305,7 +305,7 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 >
 >In particular, there will not be any ‘courtesy authorships.’ Unless you raise this an issue with me, I will typically assume that there are no conflicts with these guidelines. Let me know well before the submission if this is not the case! Following these rules is a way for all of us to demonstrate scientific integrity. The main idea behind this rule is that everyone listed as an author should be comfortable with giving a talk on the work. If this is not the case, something is wrong.
 
->_[Neurolinguistics-UZH_2026](https://gitlab.uzh.ch/alexis.hervais-adelman/dynoball.org/-/wikis/Lab_Manual/Lab_Manual_08)_:
+>_[Neurolinguistics-UZH_2026](https://dynoball.org/)_:
 >
 >Your notebooks as evidence: Documenting your work serves as important evidence of your contributions to projects. Your weekly reports, project updates, and documented analyses all contribute to the record of your scientific involvement.
 >

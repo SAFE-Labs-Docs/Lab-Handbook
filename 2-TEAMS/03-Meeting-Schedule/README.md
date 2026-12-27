@@ -195,7 +195,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 
 >_[MindaLab_2026](https://mindalab.com/wp-content/uploads/2026/10/categorization_lab_manual.pdf)_:
 >
->We hold a 1.5 hour lab meeting every week. The weekly meeting consists of core lab members (Me, graduate students, postdocs and honours students, when possible). Occasionally, other members will be invited to attend as well. The purpose of these meetings is to discuss current projects, to engage in debate or discussion about topics in the literature, and to plan future studies. Mostly, the purpose of the lab meeting is to solve problems. We meet in room 5017 WIRB. I usually schedule lab meetings at a time that is convenient for the maximum number of people. This varies by term, and it may vary even by month. We don’t usually meet as often in the summer.
+>We hold a 1.5 hour lab meeting every other week. The meeting consists of core lab members (Me, graduate students, postdocs and honours students, when possible). Occasionally, other members will be invited to attend as well. The purpose of these meetings is to discuss current projects, to engage in debate or discussion about topics in the literature, and to plan future studies. Mostly, the purpose of the lab meeting is to solve problems. We meet in room 4019 WIRB (or 5107). I usually schedule lab meetings at a time that is convenient for the maximum number of people. This varies by term, and it may vary even by month. We don’t usually meet as often in the summer.
 
 >_[VORTEXLab_2026](https://github.com/uw-vortex/VORTEX-handbook/blob/master/03-communications.md)_:
 >

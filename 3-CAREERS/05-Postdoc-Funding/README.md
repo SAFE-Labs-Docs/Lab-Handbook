@@ -192,7 +192,7 @@ While we recommend this commitment is publicly documented, based on user feedbac
 ### United States
 >_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
 >
->All positions are fully funded.
+>Postdocs: UMB ties postdoc salaries to NRSA levels. Contracts are renewed annually. Postdocs get a pay bump on the anniversary of their start date, based on how many years’ experience.
 
 >_[BerkeleyAgroecologyLab_2026](https://ourenvironment.berkeley.edu/people/timothy-bowles)_:
 >

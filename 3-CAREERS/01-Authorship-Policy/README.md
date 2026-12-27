@@ -632,7 +632,7 @@ Authorship vs acknowledgement is not always clear for a publication, but typical
 >
 >Coauthorship is earned by making an important intellectual contribution to someone else’s project (helping out with field or lab work is, emphatically, not enough). Examples of intellectual contributions include: contributing to the design of an experiment or field study; analyzing or visualizing data in a way that provides new insight; sharing code or insight that changes the message of the paper; preparing graphics or writing substantial portions of text; providing critical and constructive feedback on drafts (but note: editing for language and style, which changes the words but not the message, is not sufficient for coauthorship). Each year we will devote at least one lab meeting to discussing the general criteria for coauthorship.
 
->_[RykerResearchLab_2026](https://katherineryker.notion.site/Authorship-Agreement-de2ab41122dd4e8c88455f6549521f2d)_:
+>_[RykerResearchLab_2026](https://katherineryker.notion.site/Authorship-Agreement-de2ab41122dd4e8c86455f6549521f2d)_:
 >
 >One person should ultimately be responsible for the selection, development and analyses used to address a central thesis or research question guiding the paper’s development; this person is typically the lead (first) author. All authors should have a substantial contribution to the intellectual work of the paper and all authors should be able to communicate and defend the paper as a whole if asked. Typically what this means is that all authors have participated in multiple contributor roles, including at least some elements of the writing process. All authors participate in approving the files submitted for publication.
 

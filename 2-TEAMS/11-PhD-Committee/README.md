@@ -82,10 +82,6 @@ NOTE: Some institutions already implement this process (e.g. "PhD Committee"), o
 >After the end of your first and second year you will have to pass through your transfer and confirmation of status, respectively. For each of these milestones, you will be expected to give a talk on your research-to-date, and produce written work that will form part of your thesis (and may also contribute to publications). You will be assessed by the Director of Graduate Studies and another faculty member with related expertise. These are important and useful milestones to ensure the timely and successful completion of your PhD, and you should take them seriously.
 
 ### United States
->_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
->
->Thesis committee policies are set by the graduate programs.
-
 >_[BahlaiLab_2026](https://github.com/BahlaiLab/Policies/blob/master/Committee_expectations.md)_:
 >
 >Department rules say you should meet with them all together at least once a year, but it certainly doesn't hurt to meet more often than that (okay it might, if you're not using your time well- but we'll cover that in this section).

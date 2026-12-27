@@ -703,10 +703,6 @@ While we recommend this commitment is publicly documented, based on user feedbac
 >* **Weekends/after hours**: I **don’t** expect responses outside of normal hours (unless there's a clear, urgent deadline or event). I may send messages, but **don’t feel pressured** to reply until you're back in work mode.
 >* **Urgency**: If something critical comes up (e.g., paper submission, conference presentation), we’ll discuss strategies in advance, so you’re not left guessing.
 
->_[JiangLab_2026](https://jianglab.psychology.uiowa.edu/Expectations.html)_:
->
->It is okay to take a day off to decompress from time to time. However, if you will be out of town or take a longer break, please let me know so I won’t be worried about not having seen you in a while. Each lab member can usually take up to 3 weeks of vacation time each year. In addition, I don’t expect lab members to work between 12/15 and the first week of January. Please inform me your vacation plans before booking your trip.
-
 >_[JonesLabUKY_2026](https://joneslab.ca.uky.edu/sites/joneslab.ca.uky.edu/files/joneslablivingdocument.pdf)_:
 >
 >Note that spending 80 hours in the lab each week does not mean you are “doing it right” or going to be successful. Balancing work with non-work activities is important for your overall mental health and well-being, and burn-out is real. 80-hour weeks should not be the goal, and I strongly believe you can be highly productive and successful with a very reasonable number of hours in the lab. If you aren’t getting enough done, think about your distribution of effort. Are you organized and efficient with your time? Are you prioritizing the right things? Are you struggling with an experiment, analysis, or writing and need additional support? If you feel you are putting in adequate effort but not seeing the results you want, please talk to me. Don’t compare yourself to others; their circumstances are likely different, and you can improve your situation in a way that is optimal for you, your mental health, and your productivity. We all struggle with balance- I am always happy to talk about this with you and there are resources available to help.

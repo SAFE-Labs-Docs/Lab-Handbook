@@ -318,15 +318,6 @@ I understand that people decide to leave the lab for different reasons, and may 
 >- If someone comes up with an idea for a research project while working in the lab and that idea benefits from lab resources, discussions with labmates and with Reshanne, etc, these constitute bona fide contributions to research. That means they must invite Reshanne and anyone else who contributed to collaborate on the project. Remember that ideas are the lifeblood of science: if someone contributed to the development of your idea, then you are ethically obligated to give that person credit when your idea comes to fruition (in many cases, this means authorship).
 
 ### United States
->_[AeryJonesLab_2026](https://aeryjoneslab.github.io/philosophy)_:
->
->- Let Emily know as far in advance as possible about your departure plans. She will help you arrange the following:
->    - Teaching any skills unique to you to other lab members
->    - Leaving your records and data organized
->    - Storing, transferring, or discarding your remaining samples, supplies, and desk items
->    - Arranging a realistic timeline for remaining papers, or transfer those projects to other lab members
->- Please keep Emily updated on your life, your accomplishments, and your contact info. She loves seeing her trainees succeed in whatever their chosen career path is. Her door is always open to you as your mentor.
-
 >_[BahlaiLab_2026](https://github.com/BahlaiLab/Policies/blob/master/general_guidelines.md)_:
 >
 >Authorship expectations do not expire when someone graduates, changes institutions, or otherwise leaves the lab. Contributions remain contributions, and authorship should continue to reflect the work people have done regardless of where they are currently employed. However, research projects also carry obligations. If a project remains inactive for an extended period after a student or researcher leaves, I may choose to move the project forward so that the work, data, and resources invested in it can continue to contribute to science (see open science policy above). As a general guideline, projects that have seen no substantial progress for approximately one year may be considered inactive.
